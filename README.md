@@ -22,7 +22,7 @@ Image, video, and 3D SDF input rendered to 24-bit TrueColor ASCII, Braille, Baye
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-ascii-magic.git
+git clone https://github.com/NullAITech/zoth-ascii-magic.git
 cd zoth-ascii-magic
 python3 server.py --port 8132
 ```
@@ -106,9 +106,9 @@ zoth-ascii-magic/
 
 - **Buy Us a Coffee (Stripe)**: [https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana Tip Address**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
-- **Zoth Studio Dossier**: [https://zoth.nullai.tech/tools/zoth-ascii-magic](https://zoth.nullai.tech/tools/zoth-ascii-magic)
-- **Repository**: [https://github.com/1nc0gn30/zoth-ascii-magic](https://github.com/1nc0gn30/zoth-ascii-magic)
+- **Zoth Studio Dossier**: [https://zoth.tech/tools/zoth-ascii-magic](https://zoth.tech/tools/zoth-ascii-magic)
+- **Repository**: [https://github.com/NullAITech/zoth-ascii-magic](https://github.com/NullAITech/zoth-ascii-magic)
 
 ## License
 
-Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech (@1nc0gn30)** • **NullAI Platform** ([GitHub](https://github.com/1nc0gn30/zoth-ascii-magic) · [https://nullai.tech](https://nullai.tech)).
+Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech (@1nc0gn30)** • **NullAI Platform** ([GitHub](https://github.com/NullAITech/zoth-ascii-magic) · [https://nullai.tech](https://nullai.tech)).
